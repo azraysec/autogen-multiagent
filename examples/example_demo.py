@@ -24,18 +24,22 @@ def demo_system_overview():
     print("-" * 80)
     print("""
     User Input
-        ↓
+        |
+        v
     Project Manager (Orchestrator)
-        ↓
-    ┌──────────┬──────────┬──────────┬──────────┐
-    │          │          │          │          │
-Frontend    Backend   DevOps      QA
-Developer   Developer Engineer   Tester
-    │          │          │          │
-    └──────────┴──────────┴──────────┴──────────┘
-        ↓
+        |
+        v
+    +----------+----------+----------+----------+
+    |          |          |          |          |
+    Frontend   Backend    DevOps     QA
+    Developer  Developer  Engineer   Tester
+    |          |          |          |          |
+    +----------+----------+----------+----------+
+        |
+        v
     Coordinated Result
-        ↓
+        |
+        v
     Back to User
     """)
 
